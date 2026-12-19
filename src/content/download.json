@@ -883,7 +883,7 @@
                 {
                   "kind": "text",
                   "node": "80:119",
-                  "text": "Preview builds are unsigned, so the first run takes one extra click. Nothing is recorded until you start monitoring, and nothing leaves your PC.",
+                  "text": "This unsigned preview upgrades history to version 6. Stop collection, close Intercept and Core, and back up the entire history directory first. Earlier versions cannot open upgraded history.",
                   "style": {
                     "lineHeight": "29px",
                     "color": "#3d4757",

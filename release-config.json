@@ -1,6 +1,15 @@
 {
-  "latest": "0.3.0-preview.33",
+  "latest": "0.3.0-preview.34",
   "releases": [
+    {
+      "version": "0.3.0-preview.34",
+      "date": "2026-12-19",
+      "installer": {
+        "name": "Intercept-0.3.0-preview.34-x64-setup.exe",
+        "bytes": 120420881,
+        "sha256": "1c8d149651d8305becdb381c954db6a7c0e0278c0801ed2701a9450760323d57"
+      }
+    },
     {
       "version": "0.3.0-preview.33",
       "date": "2026-11-21",

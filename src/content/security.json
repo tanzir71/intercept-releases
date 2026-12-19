@@ -2237,7 +2237,7 @@
                 {
                   "kind": "text",
                   "node": "84:417",
-                  "text": "Reading a decoy credential file",
+                  "text": "Reading or changing a decoy file outside the documented exceptions",
                   "style": {
                     "lineHeight": "23px",
                     "color": "#3d4757",
@@ -2280,7 +2280,7 @@
                 {
                   "kind": "text",
                   "node": "84:423",
-                  "text": "Opening saved sign-ins: Credential Manager, browser logins, SSH keys or an agent’s token files",
+                  "text": "Opening saved sign-ins, including agent tokens. Only a publisher-verified Claude or Codex root reading its own exact login file is exempt from the agent rule.",
                   "style": {
                     "lineHeight": "23px",
                     "color": "#3d4757",

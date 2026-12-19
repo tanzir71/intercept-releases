@@ -1,19 +1,22 @@
 {
-  "version": "0.3.0-preview.33",
+  "version": "0.3.0-preview.34",
   "platform": "Windows 11 x64",
   "channel": "prerelease",
-  "desktop_source_commit": "8bb292a89b145d2d0a9a1a5c4f1604e41c1d1c4d",
+  "desktop_source_commit": "e7838e766d67e80fa2f68d536a6c35ae3cb75030",
   "desktop_source_repository_visibility": "private",
   "installer": {
-    "name": "Intercept-0.3.0-preview.33-x64-setup.exe",
-    "bytes": 120244218,
-    "sha256": "fdd02f75a0b9269e336eb0fc8c49a593d62de61cc2e10d379bddf4f32d266854"
+    "name": "Intercept-0.3.0-preview.34-x64-setup.exe",
+    "bytes": 120420881,
+    "sha256": "1c8d149651d8305becdb381c954db6a7c0e0278c0801ed2701a9450760323d57"
   },
-  "essential_checks": 80,
-  "native_checks": 29,
-  "packaged_checks": 51,
-  "native_and_ui_build_source_commit": "8bb292a89b145d2d0a9a1a5c4f1604e41c1d1c4d",
-  "implementation_review_complete": true,
-  "native_physical_calibration": "unproven; optional trials not run",
+  "native_and_ui_build_source_commit": "e7838e766d67e80fa2f68d536a6c35ae3cb75030",
+  "core_sha256": "3b9a54345f096ad0d8b6e256251934a15b694b91ce2554793c2a133d8c475b34",
+  "guard_sha256": "c51f9a277ff33c959c1aa1abd183b6aaa1bbe53744d28c000ec39ed14fa92b0c",
+  "app_asar_sha256": "05b8e67d6efcbe7eab690949f562c60a7881baceeac69788fe1f5dceeb3520de",
+  "release_qa": "Skipped for this preview",
+  "signed": false,
+  "replay_gate": "No additional alert types approved",
+  "implementation_review_complete": false,
+  "native_physical_calibration": "Not run for this preview",
   "full_v5_complete": false
 }

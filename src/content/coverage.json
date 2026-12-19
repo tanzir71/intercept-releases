@@ -61,7 +61,7 @@
     {
       "kind": "text",
       "node": "93:853",
-      "text": "Windows doesn’t expose everything. An observed file request can fail. Short-lived programs and connections can disappear between checks. Address types give context, but they cannot identify a harmful destination. Intercept records activity and leaves protection to Windows and your antivirus.",
+      "text": "Windows doesn’t expose everything. An observed file request can fail. Short-lived programs and connections can disappear between checks. File types come from names. Address types come from local range tables. Neither establishes that something is harmful. Windows may hide Defender exclusions or the program that changed a setting. Intercept records activity and leaves protection to Windows and your antivirus.",
       "style": {
         "lineHeight": "30px",
         "color": "#3d4757",
