@@ -948,7 +948,7 @@
     {
       "kind": "text",
       "node": "84:286",
-      "text": "Intercept records metadata about activity, with the source of each field. It does not record content.",
+      "text": "Intercept records activity metadata and where it came from. It never reads your documents’ contents. File types come from names. Intercept checks programs locally for signatures and hashes. Download marks on programs can supply a zone number. Intercept does not keep the download address.",
       "style": {
         "lineHeight": "28px",
         "color": "#3d4757",
